@@ -1,0 +1,14 @@
+check_lowercase: true
+check_english: true
+check_special: true
+check_sensitive: true
+enable_autofix: true
+allowed_runes: " "
+sensitive_keywords:
+  - password
+  - token
+  - api_key
+  - client_secret
+sensitive_patterns:
+  - '(?i)private[ _-]?key'
+  - '(?i)session[ _-]?id'

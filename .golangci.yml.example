@@ -1,0 +1,13 @@
+version: "2"
+linters:
+  default: none
+  enable:
+    - loglint
+  settings:
+    custom:
+      loglint:
+        type: module
+        description: checks log messages and sensitive data leaks
+        settings:
+          config: .loglint.yml
+          enable_autofix: true
